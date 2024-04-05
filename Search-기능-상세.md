@@ -1,10 +1,9 @@
 ## 미리보기
-* 캠핑장 이름 검색
-* 캠핑장 필터링 검색
-* 무한스크롤, 더이상 가져올 데이터 없을시 알림
 
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/c6dbd9eb-7d36-4c73-9909-d14b93b626f8" width=30%> <img src="https://github.com/CampingMate/CampingMate/assets/127173772/4ae29a2a-a09f-495b-b0a8-f5011e31767e" width=30%> <img src="https://github.com/CampingMate/CampingMate/assets/127173772/e8c2a3ca-85f8-482c-8951-09d356698cca" width=30%>
-
+|캠핑장 이름 검색|캠핑장 필터링 검색|무한스크롤|
+|---|---|---|
+|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/c6dbd9eb-7d36-4c73-9909-d14b93b626f8"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/4ae29a2a-a09f-495b-b0a8-f5011e31767e"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/e8c2a3ca-85f8-482c-8951-09d356698cca"  height=296 width=144 /></p>
+| -  홈화면에서 검색EditText클릭시 SearchActivity로 이동 <br/> - 캠핑장 이름 검색시 해당 이름의 캠핑장 검색 <br/> - 단어가 아닌 글자여도 해당 글자가 포함된 캠핑장 이름 검색|- 카테고리 클릭시 SearchActivity로 이동 <br/> - 선택된 카테고리의 칩이 선택된 상태로 필터링창 생성 <br/> - 적용하기 버튼 클릭시 활성화된 칩들로 필터링검색 <br/> - 초기화버튼 클릭시 활성화된 모든칩 비활성화| - 스크롤 최하단 이동시 5개의 데이터 추가로 가져옴 <br/> - 더이상 가져올 데이터가 없다면 사용자에게 알림 |
 
 ## 코드 하이라이트
 ### [SearchActivity](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/presentation/search/SearchActivity.kt)
