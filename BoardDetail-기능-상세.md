@@ -1,7 +1,7 @@
 ## 미리보기
 | 게시글 보기 및 삭제 | 댓글 작성 및 삭제 |
 | --- | --- |
-| <p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/84883277/1acfa7e1-2fc7-41b8-a982-f8c344f149a8" width="180" /> <img src="https://github.com/CampingMate/CampingMate/assets/84883277/12edba8f-cce6-4c6d-8ee1-faff3a2c1472" width="180" /></p> | <p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/84883277/93e87c9f-c116-4511-8720-625680165d37" width="180" /><img src="https://github.com/CampingMate/CampingMate/assets/84883277/100942fd-b844-42ca-b4c5-c4b09be8f8c5" width="180" /></p> |
+| <p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/84883277/1acfa7e1-2fc7-41b8-a982-f8c344f149a8" width="200" /> <img src="https://github.com/CampingMate/CampingMate/assets/84883277/12edba8f-cce6-4c6d-8ee1-faff3a2c1472" width="200" /></p> | <p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/84883277/93e87c9f-c116-4511-8720-625680165d37" width="200" /><img src="https://github.com/CampingMate/CampingMate/assets/84883277/100942fd-b844-42ca-b4c5-c4b09be8f8c5" width="200" /></p> |
 | - 작성 유저 정보 보기<br/> - 작성 글 보기<br/>- 최근 댓글 및 전체 댓글 개수 보기<br/>- 게시물 권한 확인 후, 삭제 권한 부여<br/> | - 작성된 댓글 최상단 노출<br/>- 스와이프 새로고침 시, 시간순 재배치<br/>- 댓글 작성 시, 업로드 버튼 활성화<br/>- 댓글 소유자 확인 후, 삭제 권한 부여<br/> |
 
 ## 코드 하이라이트
