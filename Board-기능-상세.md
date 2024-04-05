@@ -2,10 +2,10 @@
 
 | 게시물 검색 | 게시물 목록 보기 | 게시물 작성 이동 |
 |---|---|---|
-|  <img src="https://github.com/CampingMate/CampingMate/assets/84883277/20d44e4c-738e-4b15-aa9e-17fa06bc0bd5" width="250" /> | <img src="https://github.com/CampingMate/CampingMate/assets/84883277/c736026d-1c49-401c-96cb-7db9a695d825" width="250" /> |   <img src="https://github.com/CampingMate/CampingMate/assets/84883277/657fe914-c09c-4cf4-8980-7ffd303c3dc1" width="250" /> |
+| <p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/84883277/20d44e4c-738e-4b15-aa9e-17fa06bc0bd5" width="250" height="550"/> </p> |  <p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/84883277/c736026d-1c49-401c-96cb-7db9a695d825" width="250" height="550"/></p> |<p align="center"> <img src="https://github.com/CampingMate/CampingMate/assets/84883277/657fe914-c09c-4cf4-8980-7ffd303c3dc1" width="250" height="550"/> </p>|
 | - ElasticSearch에서 게시물 정보 가져오기<br/>- 로딩 중 애니메이션 | - 스와이프 새로고침 <br/>- Multitype Recycler ViewHolder 를 사용한 무한 스크롤(페이징)<br/>- Shimmer Effect | - 게시물 작성화면 이동(애니메이션 적용) |
 ## 코드 하이라이트
-### [BoardFragment.kt]()
+### [BoardFragment.kt](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/presentation/board/BoardFragment.kt)
 > 로그인 여부에 따른 리스너 분기
 ```kotlin
   private fun updateUiForLogin(user: User?) {
@@ -21,7 +21,7 @@
   }
 ```
 
-### [BoardViewModel.kt]()
+### [BoardViewModel.kt](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/presentation/board/BoardViewModel.kt)
 
 > 게시물 정보를 가져오기
 ```kotlin
@@ -75,7 +75,7 @@ fun handleEvent(event: BoardEvent) {
 }
 ```
 
-### [GetPostsUserCase.kt]()
+### [GetPostsUseCase.kt](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/domain/usecase/GetUserUseCase.kt)
 > 게시물 정보를 View에 필요한 형태로 가져오는 유즈케이스
 ```kotlin
 class GetPostsUseCase(
@@ -91,7 +91,7 @@ class GetPostsUseCase(
 }
 ```
 
-### [FirestoreDataSourceImpl.kt]()
+### [FirestoreDataSourceImpl.kt](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/data/remote/firestore/FirestoreDataSourceImpl.kt)
 > firestore 에서 게시물 정보를 가져옴, 페이징 지원
 ```kotlin
 class FirestoreDataSourceImpl(
@@ -115,7 +115,7 @@ class FirestoreDataSourceImpl(
     }
 ```
 
-### [ScreenUtils.kt]()
+### [ScreenUtils.kt](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/utils/ScreenUtils.kt)
 > 디바운싱 확장함수
 ```kotlin
 fun View.setDebouncedOnClickListener(debounceTime: Long = 1000L, action: (View) -> Unit) {
