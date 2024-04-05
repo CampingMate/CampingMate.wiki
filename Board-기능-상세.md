@@ -180,7 +180,7 @@ sealed class PostListItem {
 <details>
   <summary>개선 코드</summary>
 
-> ListItem 정보 제거
+> View 에서 ListItem 정보 제거
 
 ```kotlin
 private fun updatePostList(posts: List<PostListItem>, shouldScrollToTop: Boolean) {
