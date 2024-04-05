@@ -96,5 +96,3 @@ fun loadMoreData(selectedChipName: String) {
     }
 }
 ```
-```kotlin
-```
