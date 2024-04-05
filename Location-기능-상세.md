@@ -2,8 +2,10 @@
 * 지역 클릭시 해당지역 캠핑장 노출
 * 스크롤시 무한스크롤
 
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/3c592c6d-3660-4bc6-98ca-a8cb3ba634d1" width=30%> 
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/6f90bac6-f39c-4579-8ec5-031601a02bc5" width=30%> 
+|지역별 캠핑장|무한스크롤|
+|---|---|
+|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/3c592c6d-3660-4bc6-98ca-a8cb3ba634d1"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/6f90bac6-f39c-4579-8ec5-031601a02bc5"  height=296 width=144 /></p>
+| -  홈화면에서 '지역별 캠핑장' 또는 '>'클릭시 이동 <br/> - 원하는 지역 선택시 해당지역 캠핑장 정보 제공|- 무한스크롤 기능 제공 <br/> - 스크롤 최하단 이동시 데이터 5개씩 불러옴 <br/> - 더이상 불러올 데이터 없을시 사용자에게 알림|
 
 
 ## 코드 하이라이트
