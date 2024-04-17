@@ -5,9 +5,6 @@
 | - 제목, 내용 작성 시 게시 버튼 활성화<br/>- 업로드 후 작성된 글 보기 이동<br/>- 글 작성 후 게시판 이동 시, 작성된 글 최상단 노출<br/>- 게시글 작성 중, 이미지 영역 사라지는 애니메이션 적용하여 작성 영역 보장  | - 이전 선택된 이미지 상태 복원 기능* <br/>- 선택 이미지 개수 제한<br/>- 다중 선택 기능 |
 
 ## 코드 하이라이트
-### [Custom PhotoPickerView](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/presentation/common/colorpicker/ImagePicker.kt)
-
-
 
 ### [PostWriteActivity.kt](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/presentation/postwrite/PostWriteActivity.kt)
 
