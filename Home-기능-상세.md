@@ -2,7 +2,7 @@
 어플의 첫 화면인 Home화면
 
 Home화면의 주 목적은 여러 분류를 통해 간략한 캠핑장리스트를 보여주는 것으로, 더 많은, 더 다양한 정보는 다른 페이지에서 확인할 수 있다.
-|카테고리 & 휴일정보 & 지역별 캠핑장|댓글순 캠핑장 & 반려동물 동반가능 캠핑장|테마별 캠핑장|
+|카테고리 & 휴일정보 <br>& 지역별 캠핑장|댓글순 캠핑장 <br>& 반려동물 동반가능 캠핑장|테마별 캠핑장|
 |---|---|---|
 |<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/94032024/7bb5102a-4a09-4df0-8f3a-a305269ba32c" /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/94032024/6f453f7b-5852-45fe-a9d7-e33a3d2e1bd8" /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/94032024/6b427e2f-11f4-4c9a-8499-beaa81de898b" /></p>|
 | - 캠핑장 유형별 필터검색 가능 <br/> - 가장 가까운 휴일정보 확인<br/> - 지역별 필터링을 통한 캠핑장 리스트 확인|- 댓글이 많이 쌓인 캠핑장 리스트 확인 <br/> - 반려동물 동반이 가능한 캠핑장 리스트 확인|- 테마별 필터링을 통한 캠핑장 리스트 확인
