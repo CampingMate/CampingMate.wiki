@@ -8,14 +8,15 @@ Home화면의 주 목적은 여러 분류를 통해 간략한 캠핑장리스트
 | - 캠핑장 유형별 필터검색 가능 <br/> - 가장 가까운 휴일정보 확인<br/> - 지역별 필터링을 통한 캠핑장 리스트 확인|- 댓글이 많이 쌓인 캠핑장 리스트 확인 <br/> - 반려동물 동반이 가능한 캠핑장 리스트 확인|- 테마별 필터링을 통한 캠핑장 리스트 확인
 
 ## 레이아웃 상세(레이아웃 관련 정보)
-
+### [item_review_camp.xml](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/res/layout/item_review_camp.xml)
+가로리사이클러뷰인 만큼 스마트폰별 서로 다른 사이즈를 대응하기 위해 width를 match_parent로 맞추고 우측 마진을 주어 어느 사이즈에서도 화면에 하나의 캠핑장아이템이 보여지게 세팅해두었다.
 
 ## 코드 하이라이트(코드 스니펫, 코드 설명)
 Home화면을 위한 HomeFragment.kt 파일 코드이다.
 HomeFragment에서는 ViewModel을 통해 UI 영역과 데이터처리 영역을 분리시켰다.
 <br>
 
-#### 홈화면 복귀시 댓글캠핑장 최신화
+> 홈화면 복귀시 댓글캠핑장 최신화
 ```Kotlin
 //homeViewModel
 private val _reviewItem  : MutableLiveData<MutableList<HomeEntity>> = MutableLiveData()
