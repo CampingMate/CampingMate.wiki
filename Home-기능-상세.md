@@ -16,6 +16,11 @@ Home화면을 위한 HomeFragment.kt 파일 코드이다.
 HomeFragment에서는 ViewModel을 통해 UI 영역과 데이터처리 영역을 분리시켰다.
 <br>
 
+> #### 스플래시단계에서 데이터 불러오기
+### [SplashViewModel.kt](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/presentation/splash/SplashViewModel.kt)
+일반적인 상황에서는 homefragmnet가 onViewCreated될때 관련함수를 실행시키겠지만 이렇게 되면 onStart되었을때 데이터가 로드되는 시간이 길어져 데이터를 불러오기 시작할때를 앱이 실행될때, 즉 스플래시단계에서부터 home에서 필요한 데이터를 불러오게 처리하고 있다.
+<br>
+
 > #### 홈화면 복귀시 댓글캠핑장 최신화
 ```Kotlin
 //homeViewModel
