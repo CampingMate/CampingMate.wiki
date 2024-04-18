@@ -16,7 +16,7 @@ Home화면을 위한 HomeFragment.kt 파일 코드이다.
 HomeFragment에서는 ViewModel을 통해 UI 영역과 데이터처리 영역을 분리시켰다.
 <br>
 
-> 홈화면 복귀시 댓글캠핑장 최신화
+> #### 홈화면 복귀시 댓글캠핑장 최신화
 ```Kotlin
 //homeViewModel
 private val _reviewItem  : MutableLiveData<MutableList<HomeEntity>> = MutableLiveData()
@@ -75,7 +75,7 @@ Activity로 Intent전환 후 복귀시에는 마지막 상태의 Home화면이 �
 registerForActivityResult와 같이 Activity에서 Home을 돌아올때 값을 받아올 수도 있겠지만 Activity에서 Home으로 되돌아올 진입점이 많기 때문에 onResume상태에서 initReviewItem함수를 다시 실행시켰다.
 <br>
 
-#### 스크롤 위치 저장
+> #### 스크롤 위치 저장
 ```Kotlin
 private var scrollView: ScrollView? = null
 private var scrollPosition: Int = 0
