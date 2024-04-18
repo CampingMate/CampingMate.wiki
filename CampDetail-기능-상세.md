@@ -1,21 +1,21 @@
 ## 미리보기
-* 캠핑장 사진보기
-* 북마크/댓글 과 같이 로그인이 필요한 기능 사용시 로그인화면 전환가능한 Snackbar표시
-* 댓글 작성/삭제 기능
-* 캠핑장 예약페이지 연결
-* 캠핑장 전화연결
-* 플로팅버튼을 이용한 화면 최상단 이동
-* 주변 마트 표시
-* 캠핑장까지 경로 검색
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/8bf98eef-4e78-48d6-a70e-a14c619b752f" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/5e0b3577-225c-406f-86db-e3af939e2e74" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/571cb1c5-e607-4daf-8525-f85b9570c79d" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/783705e8-3aa0-4988-83ba-9ff662c1b600" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/dc16ec00-bebc-44a3-bce8-eb492fed02f9" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/127173772/e590d8bb-d0e4-4060-b3db-e509d8d26644" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/89232547/088b915a-42a6-4e07-adca-4e2a55075ed5" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/89232547/b8fd86ba-9fde-4f59-a927-6e0adb53b940" width=30%>
-<img src="https://github.com/CampingMate/CampingMate/assets/89232547/c34a1b89-f327-44b7-a659-a6b16510a599" width=30%>
+
+|캠핑장 사진보기|로그인화면 전환|댓글 작성/삭제 기능|
+|---|---|---|
+|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/8bf98eef-4e78-48d6-a70e-a14c619b752f"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/5e0b3577-225c-406f-86db-e3af939e2e74"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/571cb1c5-e607-4daf-8525-f85b9570c79d"  height=296 width=144 /></p>
+| -  좌우 스크롤을 통해 사진확인 <br/> -  ViewPager Indicator사용해서 현재 사진 위치표시|- 로그인이 필요한 기능 사용시 로그인화면 전환가능한 Snackbar표시| - 댓글 작성 및 삭제 기능|
+
+|예약페이지|전화걸기|화면이동|
+|---|---|---|
+|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/783705e8-3aa0-4988-83ba-9ff662c1b600"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/dc16ec00-bebc-44a3-bce8-eb492fed02f9"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/127173772/e590d8bb-d0e4-4060-b3db-e509d8d26644"  height=296 width=144 /></p>
+| -  저장된 캠핑장 예약페이지로 이동|- 저장된 캠핑장 전화로 전화연결| - 화면 최상단으로 이동가능한 플로팅버튼 |
+
+|마트 표시|경로 탐색|
+|---|---|
+|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/89232547/088b915a-42a6-4e07-adca-4e2a55075ed5"  height=296 width=144 /></p>|<p align="center"><img src="https://github.com/CampingMate/CampingMate/assets/89232547/b8fd86ba-9fde-4f59-a927-6e0adb53b940"  height=296 width=144 /> <img src="https://github.com/CampingMate/CampingMate/assets/89232547/c34a1b89-f327-44b7-a659-a6b16510a599"  height=296 width=144 /></p>
+| -  캠핑장 주변 대형점포 표시|- 현재 위치부터 캠핑장까지의 경로 탐색|
+
+
 
 ## 코드 하이라이트
 ### [CampDetailActivity](https://github.com/CampingMate/CampingMate/blob/dev/app/src/main/java/com/brandon/campingmate/presentation/campdetail/CampDetailActivity.kt)
